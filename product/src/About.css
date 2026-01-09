@@ -1,0 +1,82 @@
+/* About.css */
+
+.about-wrapper {
+  background-color: #0f1221; /* same black background */
+  color: whitesmoke; /* white text */
+  min-height: 100vh; /* full height */
+  padding: 3rem 2rem;
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeIn 1s ease forwards;
+}
+
+.about-title {
+  font-size: 3rem;
+  font-weight: bolder;
+  margin-bottom: 2rem;
+  color: #e91e63; /* matching your accent pink */
+  text-align: center;
+}
+
+/* Content container */
+.about-content {
+  max-width: 700px;
+  font-size: 1.2rem;
+  line-height: 1.8;
+  font-weight: 400;
+  text-align: justify;
+  animation: fadeInUp 1.2s ease forwards;
+  color: #ddd;
+}
+
+/* Button styled like your home page buttons */
+.about-btn {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.75rem 2rem;
+  background-color: #4caf50;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.about-btn:hover {
+  background-color: #45a049;
+  cursor: pointer;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-wrapper {
+    padding: 2rem 1rem;
+  }
+
+  .about-content {
+    font-size: 1rem;
+  }
+}

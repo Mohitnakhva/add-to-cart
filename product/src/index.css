@@ -1,0 +1,113 @@
+
+ .navbar {
+   background-color: rgba(39, 39, 39, 0.925);
+ }
+                      /* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+body{
+  background-color: #bab5b7e3;
+  
+}
+
+/* Main Container */
+.main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 2rem;
+  gap: 1rem;
+}
+
+/* Card Styles */
+.card {
+  width: 280px;
+  height: 380px;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Image Styling */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+/* Title Styling */
+.card h2 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+  padding: 1rem;
+  text-align: center;
+  margin: 0;
+}
+.hh1
+{
+  color: rgb(0, 0, 0);
+  font-weight: bolder;
+  font:  sans-serif;
+}
+
+/* Price Styling */
+.card p {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #e91e63;
+  text-align: center;
+  margin: 0.5rem 0;
+}
+
+/* Button Styling */
+.card a {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: #4caf50;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 4px;
+  margin: 1rem auto;
+  transition: background-color 0.3s ease;
+}
+
+.card a:hover {
+  background-color: #45a049;
+}
+.product-container {
+  min-height: 70vh; /* Keeps consistent layout even with fewer cards */
+  transition: all 0.3s ease-in-out;
+}
+
+.category-filter {
+  margin-bottom: 1.5rem;
+}
+
+.category-filter .btn {
+  transition: 0.3s ease;
+}
+
+.category-filter .btn:hover {
+  opacity: 0.85;
+}
+
+         

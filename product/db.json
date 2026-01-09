@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": "0163",
+      "name": "mohit nakhva",
+      "email": "mohitnakhva01@gmail.com",
+      "password": "mohit@1077"
+    },
+    {
+      "id": "90b6",
+      "name": "mohit nakhva",
+      "email": "mohitnakhva01@gmail.com",
+      "password": "mohit@1077"
+    },
+    {
+      "id": "ab0e",
+      "name": "mohit nakhva",
+      "email": "mohitnakhva011@gmail.com",
+      "password": "11111111"
+    },
+    {
+      "id": "5ac3",
+      "name": "mohit nakhvaff",
+      "email": "mohitnakhva301@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "0785",
+      "name": "meet nakhcva",
+      "email": "meetnakhva01@gmail.com",
+      "password": "1234567"
+    },
+    {
+      "id": "ff00",
+      "name": "mohit nakhva",
+      "email": "mohitnakhva001@gmail.com",
+      "password": "111111"
+    }
+  ]
+}
